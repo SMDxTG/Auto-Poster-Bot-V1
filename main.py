@@ -1,6 +1,7 @@
 import asyncio
 from aiohttp import web
 from logger import LOGGER
+from pyrogram import idle
 from client import Bot, Config
 from plugins.route import web_server
 
