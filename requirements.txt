@@ -1,6 +1,3 @@
-Flask
-aiohttp
-gunicorn
-Jinja2
-werkzeug
-itsdangerous
+pytz
+python-dotenv
+wzgram
