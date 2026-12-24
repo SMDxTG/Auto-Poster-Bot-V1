@@ -1,0 +1,6 @@
+Flask
+aiohttp
+gunicorn
+Jinja2
+werkzeug
+itsdangerous
