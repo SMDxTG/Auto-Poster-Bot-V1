@@ -9,6 +9,8 @@ class Config:
     API_ID = getenv("API_ID", "")
     API_HASH = getenv("API_HASH", "")
     BOT_TOKEN = getenv("BOT_TOKEN", "")
+    BIND_ADDRESS = getenv("BIND_ADDRESS", "0.0.0.0")
+    PORT = getenv("PORT", 8080)
 
 Bot = Client(
     name="Bot",
