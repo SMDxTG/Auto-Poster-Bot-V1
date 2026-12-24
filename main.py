@@ -16,7 +16,7 @@ async def main():
     await web.TCPSite(server, Config.BIND_ADDRESS, Config.PORT).start()
     LOGGER.info(f"Web Server Started at http://{Config.BIND_ADDRESS}:{Config.PORT}")
 
-    await Bot.idle()
+    await idle()
 
     await Bot.stop()
     LOGGER.info("Bot stopped.")
